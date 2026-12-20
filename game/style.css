@@ -1,0 +1,38 @@
+/* SENJA RUNWAY AGUNG — halaman game layar penuh, canvas 1280x720
+   diskalakan menjaga rasio, latar senja gelap di sekelilingnya. */
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  overflow: hidden;
+  background: #101830;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background:
+    radial-gradient(ellipse at 50% 78%, #8a4a5e 0%, transparent 55%),
+    linear-gradient(180deg, #1c2750 0%, #101830 70%);
+}
+
+#game {
+  display: block;
+  width: min(100vw, calc(100vh * 16 / 9));
+  height: min(100vh, calc(100vw * 9 / 16));
+  touch-action: none;
+  cursor: crosshair;
+  box-shadow: 0 18px 70px rgba(0, 0, 0, 0.65);
+}
+
+#status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
